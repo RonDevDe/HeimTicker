@@ -8,6 +8,8 @@
 
 Wie hat sich dein Depot seit dem ersten Kauf entwickelt? Wähle einen ETF als Vergleich und sieh dir beide Verläufe für denselben Zeitraum an. Die Bilder zeigen ein **Testdepot**, keine Anlageempfehlungen.
 
+**In Entwicklung seit November 2026.** Der erste erhaltene Quellstand stammt vom 15. November. Am 22. Dezember 2026 erschien die [erste öffentliche Beta](https://github.com/RonDevDe/HeimTicker/releases/tag/v0.14.1).
+
 ## Downloads · Beta 0.14.1
 
 Wähle die Datei für dein Gerät. Für die Installation brauchst du weder Git noch Flutter.
@@ -53,10 +55,12 @@ Bei manchen Firmenprofilen kann ein Zertifikatsfehler auftreten. Auf kleinen Kac
 [GPL-3.0-or-later](LICENSE) · [Drittanbieter-Lizenzen](THIRD_PARTY_LICENSES.md) · [Änderungsprotokoll](CHANGELOG.md)
 
 <details>
-<summary><strong>Versionsgeschichte und ausführliche Funktionsübersicht</strong></summary>
+<summary><strong>Versionsgeschichte seit November 2026 und ausführliche Funktionsübersicht</strong></summary>
+
+Die Daten vor 0.14.1 bezeichnen interne Entwicklungsstände, keine GitHub-Veröffentlichungen. Sie sind anhand der Quellarchive und Projektdokumentation rekonstruiert. Für 0.4.1 ist der Zeitraum anhand der benachbarten Versionen geschätzt.
 
 
-## 0.14.1 – Widgets konfigurieren
+## 0.14.1 · 22.12.2026 – Widgets konfigurieren
 
 1. **Inhalt:** fachlichen Bereich auswählen, etwa Portfolio, Entwicklung, Analysen oder Firmenbewertung.
 2. **Umfang:** Position, Gruppe oder Unternehmen festlegen.
@@ -65,7 +69,11 @@ Bei manchen Firmenprofilen kann ein Zertifikatsfehler auftreten. Auf kleinen Kac
 
 Unter Einstellungen → Analysen lässt sich der globale Vergleichsmaßstab ändern. Für neue Installationen dient der Vanguard FTSE All-World (VWCE.DE) als Vergleichs-ETF. Anschließend die Kurse aktualisieren. Ein ETF ist nicht der Index selbst. Der Vergleich von Schlusskursen ist keine Gesamtrendite mit wiederangelegten Ausschüttungen.
 
-## Neu in 0.13.0 – Geschäftszahlen neu
+## 0.14.0 · 22.12.2026 – Bestände und Kursverläufe
+
+- Stichtage und Gebühren in der Bestandsrechnung korrigiert, fehlende Tageskurse nachladbar gemacht und die Android-Widgets vom Dashboard getrennt. [Weitere Änderungen](CHANGELOG.md)
+
+## Neu in 0.13.0 · 20.12.2026 – Geschäftszahlen neu
 
 - **Sechs Abschnitte mit Frage** (Analysen › Firmen › Wert › Geschäftszahlen): Wachstum · Vom Umsatz zum Gewinn · Cash ·
   Je Aktie · Bilanz · Bewertung – einklappbar, Reihenfolge über „Abschnitte ordnen“ (auch in den Einstellungen).
@@ -79,7 +87,7 @@ Unter Einstellungen → Analysen lässt sich der globale Vergleichsmaßstab änd
 - Neue Berichtsposten (Herstellkosten, F&E, Vertrieb/Verwaltung, Steuern, Abschreibungen, Dividenden, Rückkäufe,
   Umlaufvermögen u. a.) aus SEC und ESEF; als eigene Werte eintragbar und im CSV-Export. Wiki-Artikel zu allen neuen Kennzahlen.
 
-## Neu in 0.12.0 – Firmen-Chart: Zukunft, Bestand, Simulation
+## Neu in 0.12.0 · 15.12.2026 – Firmen-Chart: Zukunft, Bestand, Simulation
 
 - **Zukunftsbereich im Chart** (Analysen › Firmen › Chart): „Zukunft“ aus, 3M, 6M, 1J, 2J oder „bis letzte Marke“.
   Zonen, Linien, Waagerechte und Beschriftungen lassen sich über „heute“ hinaus zeichnen; die Zeitachse läuft mit.
@@ -92,7 +100,7 @@ Unter Einstellungen → Analysen lässt sich der globale Vergleichsmaßstab änd
   Verkauf in Zone 2; Kaufgebühr aus Ø der Käufe, letztem Kauf oder eigenem Wert; Ergebnis ohne/mit Nachkauf,
   Gewinnschwelle im Chart, Szenarien je Firma speichern. Keine Anlageberatung, ohne Steuern.
 
-## Neu in 0.11.0 – Datenquellen austauschbar
+## Neu in 0.11.0 · 13.12.2026 – Datenquellen austauschbar
 
 - **Einstellungen › Datenquellen:** Quelle je Datenart wählbar – Kurse und Historie, Wertsuche, Wechselkurse,
   Edelmetall-Bezugskurse. Wechseln lädt nur neue Kurse; Positionen, Buchungen und Historie bleiben.
@@ -112,7 +120,7 @@ Unter Einstellungen → Analysen lässt sich der globale Vergleichsmaßstab änd
 - Je Wert lässt sich das Symbol für andere Anbieter festlegen (automatisch: SAP.DE → SAP.XETRA usw.).
 - Nutzungshinweise: `NUTZUNGSHINWEISE.md` (auch in der App).
 
-## Neu in 0.10.0
+## Neu in 0.10.0 · 08.–09.12.2026
 
 - **Firmenbewertung** (Analysen › Firmen): unter „Listen“ je Aktie das Firmen-Symbol einschalten, für eine ganze
   Liste „Firmenbewertung für alle Aktien“ oder für alle Favoriten. Geladen wird nur auf Knopfdruck.
@@ -126,7 +134,7 @@ Unter Einstellungen → Analysen lässt sich der globale Vergleichsmaßstab änd
   (z. B. Elliott-Wellen), 4-Stunden-Kerzen.
 - **Ampel** aus Wachstum, Profitabilität, Bewertung, Bilanz, Dividende und Trend (Regeln im Wiki).
 
-## Neu in 0.9.1
+## Neu in 0.9.1 · 08.12.2026
 
 - **Edelmetall – Händlerlinien bleiben aktuell:** Gibt es nach dem letzten Stichtag einer Größe neuere Händlerpreise
   **anderer Größen im Bestand**, überträgt HeimTicker deren Veränderung auf die eigene Größe (gepunktete Linie).
@@ -136,7 +144,7 @@ Unter Einstellungen → Analysen lässt sich der globale Vergleichsmaßstab änd
 - **Hinweis unter der Grafik:** letzter Stichtag der Gewichtsklasse, ab wann fortgeschrieben bzw. übertragen wird und
   wie viele Händlerpreise nur für die Spanne zählen. Legende: Händlerpreis = ▲.
 
-## Neu in 0.9.0
+## Neu in 0.9.0 · 06.12.2026
 
 - **Portfolio-Werte:** Ganz oben stehen jetzt **Investiert** (Einstand der gehaltenen Stücke nach Durchschnittskosten),
   **Verkaufswert** (Edelmetall: Händler kauft; Aktien/ETF: Kurs, optional abzüglich Verkaufsgebühr) und
@@ -159,7 +167,7 @@ Unter Einstellungen → Analysen lässt sich der globale Vergleichsmaßstab änd
   mit „vollständige Daten nicht verfügbar“ gekennzeichnet (nicht in Gruppe und Rendite-Kennzahlen).
 - **Bau:** `build_on_host.sh` und `build_apk.sh` prüfen vorher mit `flutter analyze` und `flutter test` und brechen bei Fehlern ab.
 
-## Neu in 0.8.1
+## Neu in 0.8.1 · 04.12.2026
 
 - **Händlerimport:** Der höhere Preis eines Artikels ist immer „Händler verkauft“, der niedrigere „Händler kauft“ –
   egal wie die Seite sie beschriftet. Nennt die Seite beide Preise, werden beide übernommen (auch wenn die
@@ -168,7 +176,7 @@ Unter Einstellungen → Analysen lässt sich der globale Vergleichsmaßstab änd
   (XAUUSD=X usw.) an. Die Positionsseite zeigt Stand und Quelle; älter als 4 Tage → Hinweis.
 - **Automatisch aktualisieren:** Kurse und Metallpreise alle 30 Minuten, solange die App offen ist.
 
-## Neu in 0.8.0
+## Neu in 0.8.0 · 03.12.2026
 
 - **Zwölf Größen** für Kacheln und Widgets: 2 × 1 bis 4 × 4 (Spalten × Zeilen). Jeder Kachel-Typ hat eine
   Mindestgröße; kleinere Größen sind im Editor ausgegraut. Ältere zu kleine Kacheln werden beim Start angehoben.
@@ -178,14 +186,14 @@ Unter Einstellungen → Analysen lässt sich der globale Vergleichsmaßstab änd
   Kacheln am Griff ziehen oder mit ‹ › verschieben, Größe direkt wählen, aus dem Dashboard nehmen.
 - Kacheln kürzen ihren Inhalt passend zur Höhe (erst Zeilen, dann Chart) – Android nach der echten Größe im Launcher.
 
-## Neu in 0.7.3
+## Neu in 0.7.3 · 02.12.2026
 
 - **Alle Bestandsänderungen im Chart:** Positionsseite (Kursverlauf und Edelmetall-Grafik) und Analysen › Einzelwert
   zeigen jeden Kauf im sichtbaren Zeitraum (blaue Linie und Punkt) – 0.7.2 zeigte bei Edelmetall nur Käufe der
   Hauptgröße. Neu: Verkäufe mit Gewinn grün, mit Verlust rot (Ergebnis nach Durchschnittskosten inkl. Gebühren,
   wie im Verkaufsbericht). Erklärung unter dem Chart.
 
-## Neu in 0.7.2
+## Neu in 0.7.2 · 02.12.2026
 
 - **Käufe im Chart:** Positionsseite (Kursverlauf und Edelmetall-Grafik) und Analysen › Einzelwert zeigen jeden Kauf als
   dünne senkrechte blaue Linie mit blauem Punkt beim Kaufpreis.
@@ -194,7 +202,7 @@ Unter Einstellungen → Analysen lässt sich der globale Vergleichsmaßstab änd
 - **file_picker 13** (vorher 8–10): Datei öffnen/speichern unter Linux über das Desktop-Portal (KDE/GNOME-Dialog),
   Dateien über 40 MB werden nicht eingelesen. Bauen braucht Flutter 3.38 oder neuer.
 
-## Neu in 0.7.1 (Sicherheitsprüfung 02.12.2026)
+## Neu in 0.7.1 · 02.12.2026 – Sicherheitsprüfung
 
 - Links aus Nachrichten und Händlerseiten öffnen nur noch http/https-Adressen.
 - CSV-Exporte schützen vor Formeln beim Öffnen in Excel/LibreOffice (vorangestelltes ' bei = + - @).
@@ -204,7 +212,7 @@ Unter Einstellungen → Analysen lässt sich der globale Vergleichsmaßstab änd
 - Fehlermeldungen enthalten keine API-Schlüssel mehr; Flutter-Download wird per Prüfsumme geprüft.
 - Lizenz GPL-3.0-or-later (`LICENSE`, `THIRD_PARTY_LICENSES.md`).
 
-## Neu in 0.7.0
+## Neu in 0.7.0 · 20.11.2026
 
 - **Fehlerbehebung Edelmetall:** Jeder Kauf zählt mit seinem eigenen Gewicht – Positionen mit verschiedenen Größen
   werden bei allen Metallen nicht mehr zu hoch (oder zu niedrig) bewertet.
@@ -214,14 +222,14 @@ Unter Einstellungen → Analysen lässt sich der globale Vergleichsmaßstab änd
 - **Wissen:** Mini-Wiki mit 24 Artikeln zu Analysen, Bewertungen und Kennzahlen, „?“ an den Kennzahlen,
   eigene Artikel und Notizen.
 
-## Neu in 0.6.2
+## Neu in 0.6.2 · 20.11.2026
 
 - **Händler kauft** wird geschätzt, wenn eine Händlerseite nur Verkaufspreise zeigt (Verkauf bei Gold 16 %, bei Silber
   27 % über Ankauf, änderbar); Händlerseiten können als Ankaufseite markiert werden.
 - Händlerpreis-Dialog mit **CSV importieren** und **Fehlende Preise schätzen**.
 - **Gewicht** in der Summenzeile der Bestandsliste und je Kauf im Beschaffungsbericht.
 
-## Neu in 0.6.1
+## Neu in 0.6.1 · 20.11.2026
 
 - **Gold wie Silber:** Edelmetall-Positionen nach Börsenkurs (GC=F je Unze) lassen sich per Knopf mit Vorschau auf
   Bewertung nach Gewicht umstellen – behebt die Überbewertung.
@@ -230,7 +238,7 @@ Unter Einstellungen → Analysen lässt sich der globale Vergleichsmaßstab änd
   Unze und je Gramm.
 - Händler-CSV meldet die Wirkung je Position und ersetzt doppelte Zeilen.
 
-## Neu in 0.6.0
+## Neu in 0.6.0 · 20.11.2026
 
 - Neuer Name **HeimTicker** (bis 0.5.1 HomeTicker); Logo und Daten bleiben, das Paket `heimticker` ersetzt `hometicker`.
 - **Edelmetall nach Gewicht:** Online-Preis (Börse je Feinunze ÷ 31,1035 g) gegen Händlerpreise; Kaufpreise zählen als
@@ -242,7 +250,7 @@ Unter Einstellungen → Analysen lässt sich der globale Vergleichsmaßstab änd
 - **Einstand** nach Durchschnittskosten, Gesamtkaufpreis in Buchungen, Plausibilitätsprüfung mit Warnsymbol.
 - Seiten unten nicht mehr abgeschnitten; Sprungmarken auf der Positionsseite; Dichte „Kompakt“.
 
-## Neu in 0.5.1
+## Neu in 0.5.1 · 20.11.2026
 
 - **Listen** (eigener Reiter): Bestand, Favoriten und eigene Listen mit Veränderung 1T/1W/1M/1J, Verlauf, Ampel, Suche.
 - **Vergleich** als Start = 100, Prozent, Log, Preis oder Einzeln; Legende hebt Linien hervor.
@@ -252,23 +260,23 @@ Unter Einstellungen → Analysen lässt sich der globale Vergleichsmaßstab änd
 - **Assetkategorie** je Position, **Verkäufer/Herkunft** je Buchung; **Geschäftszahlen** von US-Firmen (SEC).
 - **Linux-Pakete** DEB, RPM, AppImage und `.plasmoid` aus einem Ubuntu-22.04-Build; Autostart des Mini-Fensters.
 
-## Neu in 0.4.2
+## Neu in 0.4.2 · 20.11.2026
 
 - Neuer Name **HomeTicker** und neues Logo auf allen Plattformen; „TradingView“ heißt in der App jetzt „Online-Chart“.
 - Interne Kennungen bleiben, damit Updates und Daten erhalten bleiben (Details in der Installationsanleitung).
 
-## Neu in 0.4.1
+## Neu in 0.4.1 · 19.–20.11.2026
 
 - Listen (bisher Vergleichsgruppen) per CSV importieren und exportieren, bis 20 Werte je Liste; neue Arten Rohstoff und Krypto.
 - Einstellungen, Listen, Kacheln und Dashboards als JSON übertragbar (ohne Bestand und API-Schlüssel).
 - Beispiel: `docs/beispiele/listen_beispiel.csv` (Rohstoffe, ETF-Portfolio, KI-Aktien, Krypto).
 
-## Neu in 0.4.0
+## Neu in 0.4.0 · 19.11.2026
 
 - **Vergleichsgruppen** (Analysen › Vergleich), z. B. „KI-Aktien“: 2–8 Werte auf 100 normiert gegen den Vergleichsindex, gleichgewichtete Gruppe, Kennzahlentabelle, Korrelation, Kachel „Vergleich“.
 - **Anzeigegröße** 70–130 % (Einstellungen › Darstellung).
 
-## Neu in 0.3.0
+## Neu in 0.3.0 · 18.11.2026
 
 - **Nachrichten:** Schlagzeilen zu Portfolio und Favoriten (Yahoo, EQS Ad-hoc, Google News; optional Finnhub und Alpha Vantage mit Stimmungswert), Filter, Gelesen-Status, Zähler am Reiter.
 - **Analysen Einzelwert:** 50/200-Tage-Linie, Bollinger, Kerzen, RSI, MACD, Indikator-Ampel mit Begründung, Volatilität, max. Rückgang, Beta/Korrelation, Saisonalität.
@@ -276,7 +284,7 @@ Unter Einstellungen → Analysen lässt sich der globale Vergleichsmaßstab änd
 - Online-Chart optional (Browser oder eingebettet auf Android); Kacheln „Nachrichten“ und „Analyse“.
 - Datenquellen und Rechte: `docs/Datenquellen_HeimTicker.md`.
 
-## Neu in 0.2.0
+## Neu in 0.2.0 · 18.11.2026
 
 - Yahoo-Abruf für GC=F/SI=F repariert; Kennzeichnung „je Feinunze (Terminkurs)“.
 - Gold/Silber: Kauf mit Artikel und Reingewicht; Händlerkurse je Metall oder Position; Ø-Aufschlag und Ø-Spanne.
@@ -284,7 +292,7 @@ Unter Einstellungen → Analysen lässt sich der globale Vergleichsmaßstab änd
 - Mein Portfolio: Linien Wert/Invest/Verkäufe (1M, 1J, 5J, 10J, Max) und Gewinn/Verlust-Balken.
 - Mehrere Dashboards, neue Kacheln (Portfolio-Chart, Kurschart, Positionen), Widget-Verwaltung; KDE-Widget mit Dashboard-Modus.
 
-## Funktionen aus 0.1.0
+## Funktionen aus 0.1.0 · 15.11.2026
 
 - **Bestand:** Positionen (Aktie, ETF, ETC, Fonds, physisches Edelmetall), Buchungen (Kauf, Verkauf, Dividende, Gebühr), Favoriten.
 - **Kurse:** Yahoo Finance (Tageswerte 10 Jahre, davor Monatswerte), Fremdwährung mit EZB-Kursen in EUR umgerechnet.

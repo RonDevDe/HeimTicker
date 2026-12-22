@@ -1,13 +1,15 @@
 # Änderungen
 
-## 0.14.1 – Beta
+Der erste erhaltene Quellstand (0.1.0) stammt vom **15. November 2026**. Die älteren Versionsdaten bezeichnen interne Entwicklungsstände.
+
+## 0.14.1 – 22.12.2026 – Erste öffentliche Beta
 
 - Widget-Assistent mit Inhalt, Umfang, Darstellung und Format. Zu kleine Rastergrößen sind gesperrt.
 - Auswahl von Vergleichsmaßstab, Firmenbereichen und Spezialanalysen; Übergabe aus den Fachansichten.
 - Vorschau und Dashboard nutzen ein gemeinsames Raster. Lange Werte und der Wechsel von Ampel zu Chart sind korrigiert.
 - Android: gleiche App-ID und Release-Signatur wie 0.14.0, kein erneuter Schlüsselwechsel.
 
-## 0.14.0 – Beta
+## 0.14.0 – 22.12.2026 – Interne Beta
 
 - Bestand und Simulation: Stichtage, Gebühren, Ganzstücke und gespeicherte Bruchstückauswahl korrigiert.
 - Einheitliche Widget-Zeiträume und separate Android-Widget-Verwaltung in den Einstellungen.
@@ -45,4 +47,4 @@
 - Nutzungshinweis beim ersten Start; NUTZUNGSHINWEISE.md
 - Linux: neue Abhängigkeit libsecret
 
-Frühere Versionen: siehe README.md („Neu in …“).
+Frühere Versionen ab 0.1.0: siehe [Versionsgeschichte in der README](README.md).
