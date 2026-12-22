@@ -1,10 +1,60 @@
-# HeimTicker 0.14.1 – Beta
+<p align="center"><img src="branding/hometicker_icon_1024.png" width="94" alt="HeimTicker – Haus mit Kurspfeil"></p>
+<h1 align="center">HeimTicker</h1>
+<p align="center"><strong>Aktien, ETFs und Edelmetalle im eigenen Depot verfolgen.</strong><br>Für Windows 11, Linux und Android · Open Source · Kein HeimTicker-Konto</p>
 
-**Android:** Von 0.14.0 aus direkt aktualisieren, nicht deinstallieren. Nur bei älteren Testsignaturen vor dem Signaturwechsel unbedingt die [Komplettsicherung prüfen](docs/Android-Wechsel-0.14.1.md). Erst danach die alte Testinstallation entfernen.
+<p align="center"><a href="https://github.com/RonDevDe/HeimTicker/releases/tag/v0.14.1"><strong>Beta 0.14.1 herunterladen</strong></a> · <a href="#einstieg">Erste Schritte</a> · <a href="https://github.com/RonDevDe/HeimTicker/issues/new">Feedback geben</a></p>
 
-Lokale App für Kurse, Portfolio-Verlauf seit Erstkauf und die Bewertung von Gold- und Silberprodukten –
-für Linux (Linux Mint, Ubuntu, Fedora), Windows und Android (Smartphone, Tablet).
-Kein Server, keine Konten: alle Daten liegen im Datenordner des Geräts.
+![Testdepot im Design Abendglut: Depotwert, Einstand und Verlauf im Vergleich zu einem ETF](docs/bilder/dashboard.png)
+
+Wie hat sich dein Depot seit dem ersten Kauf entwickelt? Wähle einen ETF als Vergleich und sieh dir beide Verläufe für denselben Zeitraum an. Die Bilder zeigen ein **Testdepot**, keine Anlageempfehlungen.
+
+## Downloads · Beta 0.14.1
+
+Wähle die Datei für dein Gerät. Für die Installation brauchst du weder Git noch Flutter.
+
+| System | Direktdownload | Installation |
+| :--- | :--- | :--- |
+| Windows 11 · x64 | [**Setup.exe**](https://github.com/RonDevDe/HeimTicker/releases/download/v0.14.1/heimticker-0.14.1-setup.exe) | Doppelklick. Ohne Authenticode-Signatur kann Windows warnen. |
+| Android · ARM64 | [**APK**](https://github.com/RonDevDe/HeimTicker/releases/download/v0.14.1/heimticker-0.14.1-arm64.apk) | Auf Smartphone oder Tablet öffnen. Update-Hinweis unten beachten. |
+| Ubuntu / Linux Mint · x64 | [**DEB**](https://github.com/RonDevDe/HeimTicker/releases/download/v0.14.1/heimticker_0.14.1_amd64.deb) | Mit der Paketverwaltung öffnen. |
+| Fedora · x64 | [**RPM**](https://github.com/RonDevDe/HeimTicker/releases/download/v0.14.1/heimticker-0.14.1-1.x86_64.rpm) | Mit der Paketverwaltung öffnen. |
+| Linux · x64 | [**AppImage**](https://github.com/RonDevDe/HeimTicker/releases/download/v0.14.1/HeimTicker-0.14.1-x86_64.AppImage) | Als ausführbar markieren und starten. |
+| KDE Plasma 6 | [**Plasmoid**](https://github.com/RonDevDe/HeimTicker/releases/download/v0.14.1/heimticker-widget-0.14.1.plasmoid) | Optionales Widget, kein Ersatz für die App. |
+
+[SHA-256-Prüfsummen](https://github.com/RonDevDe/HeimTicker/releases/download/v0.14.1/SHA256SUMS.txt) · [Quellcode der Beta](https://github.com/RonDevDe/HeimTicker/releases/download/v0.14.1/HeimTicker-0.14.1-Quellcode.zip) · [Alle Versionen](https://github.com/RonDevDe/HeimTicker/releases)
+
+> [!IMPORTANT]
+> **Vor einem Update:** Lege eine Komplettsicherung außerhalb der App ab. Unter Android von 0.14.0 direkt aktualisieren, nicht deinstallieren. Bei älteren Testsignaturen zuerst die [Wechselanleitung](docs/Android-Wechsel-0.14.1.md) lesen und die Wiederherstellung auf einem zweiten Gerät testen. Eine Deinstallation löscht die lokalen App-Daten.
+
+## Einstieg
+
+1. **Bestand erfassen.** Trage einen ersten Kauf mit Datum, Stückzahl und Preis ein oder [importiere deine Buchungen per CSV](docs/CSV-Formate.md).
+2. **Entwicklung vergleichen.** Wähle Zeitraum und Vergleichswert, etwa einen ETF auf den MSCI World oder FTSE All-World. Die Kursvergleiche rechnen Ausschüttungen nicht als wiederangelegt ein.
+3. **Übersicht gestalten.** Lege fest, welche Positionen, Listen oder Analysen du sehen möchtest. Android-Widgets kannst du unabhängig vom Dashboard einrichten.
+
+![Widget-Editor: links die Vorschau, rechts Zeitraum, Analyse und Benchmark](docs/bilder/widget.png)
+
+### Vom Depot zur einzelnen Firma
+
+Wie viel Geld bleibt nach Investitionen übrig? Das Firmenprofil zeigt den freien Cashflow über mehrere Jahre. In der Simulation kannst du alternative Käufe und Verkäufe durchspielen, ohne deinen tatsächlichen Bestand zu ändern.
+
+![NVIDIA im Geschäftsjahr 2026: operativer und freier Cashflow, Dividenden und Aktienrückkäufe](docs/bilder/cashflow.png)
+
+### Daten und Datenschutz
+
+HeimTicker speichert dein Depot lokal auf deinem Gerät. Du brauchst keinen eigenen Server. Für Kurse, Nachrichten und Firmendaten kontaktiert die App externe Anbieter. Dabei können diese deine IP-Adresse und angefragte Wertpapiersymbole sehen. Prüfe vor dem Abruf die [Datenquellen](docs/Datenquellen_HeimTicker.md) und [Nutzungsbedingungen](NUTZUNGSHINWEISE.md). Komplettsicherungen kannst du mit einem Kennwort verschlüsseln.
+
+### Die Beta testen
+
+Bei manchen Firmenprofilen kann ein Zertifikatsfehler auftreten. Auf kleinen Kacheln können sich Datumsangaben überlappen. Weitere Hinweise zum Teststand stehen in den [Release-Notizen](https://github.com/RonDevDe/HeimTicker/releases/tag/v0.14.1).
+
+[**Fehler melden oder Verbesserung vorschlagen**](https://github.com/RonDevDe/HeimTicker/issues/new) · Nenne bitte System, App-Version, Schritte und das erwartete Ergebnis. GitHub-Issues sind öffentlich. Bitte keine echten Depotdaten, Sicherungen oder Zugangsdaten hochladen.
+
+[GPL-3.0-or-later](LICENSE) · [Drittanbieter-Lizenzen](THIRD_PARTY_LICENSES.md) · [Änderungsprotokoll](CHANGELOG.md)
+
+<details>
+<summary><strong>Versionsgeschichte und ausführliche Funktionsübersicht</strong></summary>
+
 
 ## 0.14.1 – Widgets konfigurieren
 
@@ -243,7 +293,9 @@ Unter Einstellungen → Analysen lässt sich der globale Vergleichsmaßstab änd
 - **Import/Export:** Bestandsveränderungsliste, Stichtagspreise, Portfoliohistorie (CSV), Komplettsicherung (JSON) – siehe `docs/CSV-Formate.md`.
 - **Kacheln/Widgets:** Favoriten, Einzelwert, Mein Portfolio – in der App, als Android-Widget, als KDE-Plasma-Miniprogramm und als Mini-Fenster (`heimticker --mini`).
 
-## Aufbau
+</details>
+
+## Aufbau für Entwickler
 
 | Ordner | Inhalt |
 | --- | --- |
