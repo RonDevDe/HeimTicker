@@ -1,0 +1,16 @@
+﻿liste;name;symbol;art;isin;notiz
+Rohstoffe;Gold (Terminkurs COMEX);GC=F;ROHSTOFF;;USD je Feinunze, wird in EUR umgerechnet
+Rohstoffe;Silber (Terminkurs COMEX);SI=F;ROHSTOFF;;USD je Feinunze
+Rohstoffe;Kupfer (Terminkurs COMEX);HG=F;ROHSTOFF;;USD je Pfund
+Rohstoffe;Platin (Terminkurs NYMEX);PL=F;ROHSTOFF;;USD je Feinunze
+ETF-Portfolio;iShares Core MSCI World;EUNL.DE;ETF;IE00B4L5Y983;Xetra, EUR
+ETF-Portfolio;Xtrackers MSCI Emerging Markets;XMME.DE;ETF;IE00BTJRMP35;Xetra, EUR
+ETF-Portfolio;iShares Core DAX;EXS1.DE;ETF;DE0005933931;Xetra, EUR
+KI-Aktien;NVIDIA;NVDA;AKTIE;US67066G1040;Nasdaq, USD
+KI-Aktien;AMD;AMD;AKTIE;US0079031078;Nasdaq, USD
+KI-Aktien;Microsoft;MSFT;AKTIE;US5949181045;Nasdaq, USD – an OpenAI beteiligt
+KI-Aktien;Alphabet (Google);GOOGL;AKTIE;US02079K3059;Nasdaq, USD
+KI-Aktien;OpenAI;;AKTIE;;nicht börsennotiert – wird übersprungen
+Krypto;Bitcoin;BTC-EUR;KRYPTO;;in EUR
+Krypto;Ethereum;ETH-EUR;KRYPTO;;in EUR
+Krypto;Solana;SOL-EUR;KRYPTO;;in EUR

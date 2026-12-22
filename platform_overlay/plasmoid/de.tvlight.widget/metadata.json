@@ -1,0 +1,15 @@
+{
+    "KPlugin": {
+        "Id": "de.tvlight.widget",
+        "Name": "HeimTicker",
+        "Description": "Kachel oder Dashboard aus HeimTicker",
+        "Icon": "heimticker",
+        "Category": "Utilities",
+        "Version": "0.14.1",
+        "Authors": [{ "Name": "HeimTicker" }],
+        "License": "GPL-3.0-or-later",
+        "Website": ""
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

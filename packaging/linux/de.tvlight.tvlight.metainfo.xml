@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- AppStream-Beschreibung (ab 0.5.1) – damit Software-Center (GNOME Software, Discover, Mint-Anwendungsverwaltung)
+     HeimTicker nach der Installation mit Namen, Symbol und Beschreibung anzeigen. -->
+<component type="desktop-application">
+  <id>de.tvlight.tvlight</id>
+  <name>HeimTicker</name>
+  <summary>Kurse, Listen, Portfolio-Verlauf und Berichte – lokal</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <description>
+    <p>HeimTicker zeigt Kurse, eigene Listen und den Portfolio-Verlauf seit dem Erstkauf, bewertet Gold- und
+      Silberprodukte zum Händlerankauf, sammelt Nachrichten und erstellt Berichte als PDF. Alle Daten bleiben auf dem Gerät.</p>
+  </description>
+  <launchable type="desktop-id">de.tvlight.tvlight.desktop</launchable>
+  <icon type="stock">heimticker</icon>
+  <categories>
+    <category>Office</category>
+    <category>Finance</category>
+  </categories>
+  <releases>
+    <release version="0.14.1" date="2026-12-22"/>
+    <release version="0.14.0" date="2026-12-22"/>
+    <release version="0.13.0" date="2026-12-20"/>
+    <release version="0.12.0" date="2026-12-15"/>
+    <release version="0.11.0" date="2026-12-13"/>
+    <release version="0.10.0" date="2026-12-09"/>
+    <release version="0.9.1" date="2026-12-08"/>
+    <release version="0.9.0" date="2026-12-06"/>
+    <release version="0.8.1" date="2026-12-04"/>
+    <release version="0.8.0" date="2026-12-03"/>
+    <release version="0.7.3" date="2026-12-02"/>
+    <release version="0.7.2" date="2026-12-02"/>
+    <release version="0.7.1" date="2026-12-02"/>
+    <release version="0.7.0" date="2026-11-20"/>
+    <release version="0.6.2" date="2026-11-20"/>
+    <release version="0.6.1" date="2026-11-20"/>
+    <release version="0.6.0" date="2026-11-20"/>
+    <release version="0.5.1" date="2026-11-20"/>
+  </releases>
+  <content_rating type="oars-1.1"/>
+</component>

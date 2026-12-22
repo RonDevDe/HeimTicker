@@ -1,0 +1,43 @@
+name: tvlight
+description: HeimTicker – Kurse, Portfolio-Verlauf, Listen und Edelmetall-Bewertung, lokal.
+publish_to: 'none'
+version: 0.14.1+28
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+  flutter: '>=3.22.0' # ab 0.7.2 wegen file_picker 13 tatsächlich Flutter 3.38 oder neuer nötig
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  http: ^1.2.0
+  path_provider: ^2.1.0
+  fl_chart: '>=0.68.0 <2.0.0'
+  file_picker: ^13.4.1 # ab 0.7.2 (vorher < 11): statische Methoden, Linux über Desktop-Portal
+  home_widget: '>=0.7.0 <1.0.0'
+  window_manager: 0.5.1
+  url_launcher: ^6.3.0
+  webview_flutter: ^4.8.0
+  pdf: ^3.11.0 # ab 0.5.1: Berichte als PDF (reines Dart)
+  pointycastle: ^4.0.0 # ab 0.9.0: Sicherung mit Kennwort (AES-256-GCM, PBKDF2), Bouncy Castle, MIT
+  flutter_secure_storage: ^11.2.0 # ab 0.11.0: API-Schlüssel im Schlüsselspeicher der Plattform (Linux: libsecret), BSD-3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/branding/
+    - assets/backgrounds/
+    - assets/fonts/
+    - NUTZUNGSHINWEISE.md # ab 0.11.0: Nutzungshinweise zu den Datenquellen (Erststart, Einstellungen)
+
+# Ab 0.3.2: path_provider_android 2.3.x arbeitet intern über JNI und scheitert im Release-Build mit
+# "ClassNotFoundException: Landroid/content/Context;". Bis das behoben ist, die Version davor verwenden.
+dependency_overrides:
+  path_provider_android: '>=2.2.0 <2.3.0'

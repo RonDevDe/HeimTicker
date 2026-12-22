@@ -1,0 +1,7 @@
+﻿datum;typ;position_id;name;art;isin;symbol;waehrung;metall;feingewicht_g;bewertung;menge;preis;gebuehren;notiz;artikel;herkunft;kategorie;beschaffung;als_stichtag
+2019-08-15;KAUF;au-10g;Goldbarren 10 g;EDELMETALL;;;EUR;GOLD;10;METALL;1;437,96;0;;Goldbarren 10 g;Testdaten (Marktschnitt gold.de);;LOKAL;
+2019-08-15;KAUF;ag-100g;Silberbarren 100 g;EDELMETALL;;;EUR;SILBER;100;METALL;1;57,36;0;;Silberbarren 100 g;Testdaten (Marktschnitt gold.de);;LOKAL;
+2025-05-15;KAUF;au-5g;Goldbarren 5 g;EDELMETALL;;;EUR;GOLD;5;METALL;1;477,39;0;;Goldbarren 5 g;Testdaten (Marktschnitt gold.de);;LOKAL;
+2025-05-15;KAUF;ag-100g;Silberbarren 100 g;EDELMETALL;;;EUR;SILBER;100;METALL;1;117,22;0;;Silberbarren 100 g;Testdaten (Marktschnitt gold.de);;LOKAL;
+2026-08-15;KAUF;au-5g;Goldbarren 5 g;EDELMETALL;;;EUR;GOLD;5;METALL;1;621,25;0;;Goldbarren 5 g;Testdaten (Marktschnitt gold.de);;LOKAL;
+2026-08-15;KAUF;ag-100g;Silberbarren 100 g;EDELMETALL;;;EUR;SILBER;100;METALL;1;208,66;0;;Silberbarren 100 g;Testdaten (Marktschnitt gold.de);;LOKAL;

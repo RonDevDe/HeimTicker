@@ -1,0 +1,13 @@
+{
+  "format": "heimticker-haendlerprofil-1",
+  "name": "",
+  "website": "",
+  "terms": "",
+  "note": "",
+  "pages": [
+    {"name": "", "url": "https://", "metal": "GOLD", "buyPage": false}
+  ],
+  "products": [
+    {"metal": "GOLD", "label": "", "fineGrams": 0}
+  ]
+}

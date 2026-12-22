@@ -1,0 +1,16 @@
+[Desktop Entry]
+Type=Application
+Name=HeimTicker
+GenericName=Kurse und Portfolio
+Comment=Kurse, Portfolio-Verlauf, Listen und Edelmetall-Bewertung (lokal)
+Exec=heimticker %U
+Icon=heimticker
+Terminal=false
+Categories=Office;Finance;
+Keywords=Aktien;Portfolio;Gold;Silber;Depot;HeimTicker;
+StartupWMClass=de.tvlight.tvlight
+Actions=mini;
+
+[Desktop Action mini]
+Name=HeimTicker Mini-Fenster
+Exec=heimticker --mini

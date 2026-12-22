@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0 http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+  <group name="General">
+    <entry name="mode" type="String">
+      <label>tile = eine Kachel, dashboard = ganzes Dashboard</label>
+      <default>tile</default>
+    </entry>
+    <entry name="dashboardId" type="String">
+      <label>ID des Dashboards; leer = erstes Dashboard</label>
+      <default></default>
+    </entry>
+    <entry name="tileId" type="String">
+      <label>ID der Kachel aus HeimTicker; leer = erste Kachel</label>
+      <default></default>
+    </entry>
+    <entry name="appStyle" type="Bool">
+      <label>Farben, Deckkraft und Anordnung aus dem Widget-Editor der App übernehmen</label>
+      <default>true</default>
+    </entry>
+    <entry name="filePath" type="String">
+      <label>Pfad zur Schnappschuss-Datei; leer = Standardpfad</label>
+      <default></default>
+    </entry>
+  </group>
+</kcfg>

@@ -1,0 +1,63 @@
+# HeimTicker – Flutter-Anwendungswurzel. pubspec.lock bleibt versioniert.
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+.idea/
+.vscode/
+coverage/
+.gradle/
+
+# Nur generierte Runner ausschließen, nie platform_overlay/ oder packaging/.
+/android/
+/linux/
+/windows/
+/ios/
+/macos/
+/web/
+
+# Pakete separat als Release-Anhänge bereitstellen.
+dist/
+*.apk
+*.aab
+*.deb
+*.rpm
+*.AppImage
+*.plasmoid
+*.exe
+*.msi
+*.log
+
+# Signier- und Zugangsdaten
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+*.pass
+key.properties
+local.properties
+credentials.json
+secrets.json
+.env
+.env.*
+*.env
+
+# Lokale App-Daten und Sicherungen, nicht die Testdaten unter test/fixtures/.
+hometicker-data.json
+heimticker-sicherung*.json
+heimticker-einstellungen*.json
+
+# Python-Referenztests und Systemdateien
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
+*~

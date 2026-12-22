@@ -1,0 +1,6 @@
+﻿datum;typ;position_id;name;art;isin;symbol;waehrung;metall;feingewicht_g;bewertung;menge;preis;gebuehren;notiz;artikel;herkunft;kategorie
+2015-03-10;KAUF;eunl;iShares Core MSCI World (Beispiel);ETF;IE00B4L5Y983;EUNL.DE;EUR;;;KURS;50;38,2;4,95;Beispielwerte;;Broker (Beispiel);
+2018-06-01;KAUF;kr-1oz;Krügerrand 1 oz (Beispiel);EDELMETALL;;;EUR;GOLD;31,1035;METALL;2;1105;9,9;Versand;Krügerrand 1 oz;ProAurum (Beispiel);
+2020-02-03;KAUF;ag-100g;Silberbarren 100 g (Beispiel);EDELMETALL;;;EUR;SILBER;100;METALL;5;52,4;0;;Barren 100 g Heraeus;ProAurum (Beispiel);
+2022-11-15;VERKAUF;eunl;iShares Core MSCI World (Beispiel);ETF;IE00B4L5Y983;EUNL.DE;EUR;;;KURS;10;70,1;4,95;;;;
+2023-05-02;DIVIDENDE;eunl;iShares Core MSCI World (Beispiel);ETF;IE00B4L5Y983;EUNL.DE;EUR;;;KURS;1;12,3;3,24;Ausschüttung Beispiel;;;

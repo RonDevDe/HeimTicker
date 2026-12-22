@@ -1,0 +1,43 @@
+﻿datum;position_id;name;menge;preis;wert;bewertungsart;investiert;ertraege;gewinn;kaeufe;verkaeufe
+2015-03-10;eunl;iShares Core MSCI World (Beispiel);50;38,2;1910;KURS;;;;;
+2015-03-10;GESAMT;Portfolio gesamt;;;1910;;1914,95;0;-4,95;1914,95;0
+2015-12-31;eunl;iShares Core MSCI World (Beispiel);50;38,2;1910;KURS;;;;;
+2015-12-31;GESAMT;Portfolio gesamt;;;1910;;1914,95;0;-4,95;1914,95;0
+2016-12-31;eunl;iShares Core MSCI World (Beispiel);50;38,2;1910;KURS;;;;;
+2016-12-31;GESAMT;Portfolio gesamt;;;1910;;1914,95;0;-4,95;1914,95;0
+2017-12-31;eunl;iShares Core MSCI World (Beispiel);50;38,2;1910;KURS;;;;;
+2017-12-31;GESAMT;Portfolio gesamt;;;1910;;1914,95;0;-4,95;1914,95;0
+2018-12-31;eunl;iShares Core MSCI World (Beispiel);50;38,2;1910;KURS;;;;;
+2018-12-31;kr-1oz;Krügerrand 1 oz (Beispiel);2;1078;2156;ABGELEITET;;;;;
+2018-12-31;GESAMT;Portfolio gesamt;;;4066;;4134,85;0;-68,85;4134,85;0
+2019-12-31;eunl;iShares Core MSCI World (Beispiel);50;38,2;1910;KURS;;;;;
+2019-12-31;kr-1oz;Krügerrand 1 oz (Beispiel);2;1078;2156;ABGELEITET;;;;;
+2019-12-31;GESAMT;Portfolio gesamt;;;4066;;4134,85;0;-68,85;4134,85;0
+2020-12-31;ag-100g;Silberbarren 100 g (Beispiel);5;43,7053;218,53;ABGELEITET;;;;;
+2020-12-31;eunl;iShares Core MSCI World (Beispiel);50;63;3150;KURS;;;;;
+2020-12-31;kr-1oz;Krügerrand 1 oz (Beispiel);2;1078;2156;ABGELEITET;;;;;
+2020-12-31;GESAMT;Portfolio gesamt;;;5524,53;;4396,85;0;1127,68;4396,85;0
+2021-12-31;ag-100g;Silberbarren 100 g (Beispiel);5;43,7053;218,53;ABGELEITET;;;;;
+2021-12-31;eunl;iShares Core MSCI World (Beispiel);50;63;3150;KURS;;;;;
+2021-12-31;kr-1oz;Krügerrand 1 oz (Beispiel);2;1078;2156;ABGELEITET;;;;;
+2021-12-31;GESAMT;Portfolio gesamt;;;5524,53;;4396,85;0;1127,68;4396,85;0
+2022-12-31;ag-100g;Silberbarren 100 g (Beispiel);5;43,7053;218,53;ABGELEITET;;;;;
+2022-12-31;eunl;iShares Core MSCI World (Beispiel);40;70,1;2804;KURS;;;;;
+2022-12-31;kr-1oz;Krügerrand 1 oz (Beispiel);2;1078;2156;ABGELEITET;;;;;
+2022-12-31;GESAMT;Portfolio gesamt;;;5178,53;;3700,8;0;1477,73;4396,85;696,05
+2023-12-31;ag-100g;Silberbarren 100 g (Beispiel);5;43,7053;218,53;ABGELEITET;;;;;
+2023-12-31;eunl;iShares Core MSCI World (Beispiel);40;70,1;2804;KURS;;;;;
+2023-12-31;kr-1oz;Krügerrand 1 oz (Beispiel);2;1078;2156;ABGELEITET;;;;;
+2023-12-31;GESAMT;Portfolio gesamt;;;5178,53;;3700,8;9,06;1486,79;4396,85;696,05
+2024-12-31;ag-100g;Silberbarren 100 g (Beispiel);5;43,7053;218,53;ABGELEITET;;;;;
+2024-12-31;eunl;iShares Core MSCI World (Beispiel);40;92,4;3696;MANUELL;;;;;
+2024-12-31;kr-1oz;Krügerrand 1 oz (Beispiel);2;2310;4620;ABGELEITET;;;;;
+2024-12-31;GESAMT;Portfolio gesamt;;;8534,53;;3700,8;9,06;4842,79;4396,85;696,05
+2025-12-31;ag-100g;Silberbarren 100 g (Beispiel);5;86,5;432,5;ABGELEITET;;;;;
+2025-12-31;eunl;iShares Core MSCI World (Beispiel);40;92,4;3696;MANUELL;;;;;
+2025-12-31;kr-1oz;Krügerrand 1 oz (Beispiel);2;2310;4620;ABGELEITET;;;;;
+2025-12-31;GESAMT;Portfolio gesamt;;;8748,5;;3700,8;9,06;5056,76;4396,85;696,05
+2026-11-13;ag-100g;Silberbarren 100 g (Beispiel);5;109,2632;546,32;ABGELEITET;;;;;
+2026-11-13;eunl;iShares Core MSCI World (Beispiel);40;110;4400;KURS;;;;;
+2026-11-13;kr-1oz;Krügerrand 1 oz (Beispiel);2;3080;6160;ABGELEITET;;;;;
+2026-11-13;GESAMT;Portfolio gesamt;;;11106,32;;3700,8;9,06;7414,58;4396,85;696,05

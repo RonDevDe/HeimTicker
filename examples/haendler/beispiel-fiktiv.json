@@ -1,0 +1,17 @@
+{
+  "format": "heimticker-haendlerprofil-1",
+  "name": "Edelmetall-Musterhaus (fiktiv)",
+  "website": "https://example.com",
+  "terms": "https://example.com/agb",
+  "note": "Fiktives Beispiel – die Adressen führen zu keinem Händler.",
+  "pages": [
+    {"name": "Musterhaus – Goldbarren", "url": "https://example.com/gold/barren", "metal": "GOLD", "buyPage": false},
+    {"name": "Musterhaus – Ankauf Gold", "url": "https://example.com/ankauf/gold", "metal": "GOLD", "buyPage": true},
+    {"name": "Musterhaus – Silbermünzen", "url": "https://example.com/silber/muenzen", "metal": "SILBER", "buyPage": false}
+  ],
+  "products": [
+    {"metal": "GOLD", "label": "Goldbarren 1 g", "fineGrams": 1},
+    {"metal": "GOLD", "label": "Goldmünze 1 oz", "fineGrams": 31.1035},
+    {"metal": "SILBER", "label": "Silbermünze 1 oz", "fineGrams": 31.1035}
+  ]
+}
