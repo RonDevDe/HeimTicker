@@ -2,6 +2,11 @@
 
 Der erste erhaltene Quellstand (0.1.0) stammt vom **15. November 2026**. Die älteren Versionsdaten bezeichnen interne Entwicklungsstände.
 
+## 0.14.4 – 24.12.2026 – Bestandsvergleich und Versionsanzeige
+
+- Die Einstellungen zeigen Version und Buildnummer an. Android liest beide direkt aus dem installierten Paket.
+- „Mein Portfolio“ vergleicht den heutigen Bestand mit denselben Kaufbeträgen im eingestellten Benchmark. Teilverkäufe zählen anteilig. Fehlen passende Kurse, erscheint ein Hinweis statt eines Schätzwerts.
+
 ## 0.14.1 – 22.12.2026 – Erste öffentliche Beta
 
 - Widget-Assistent mit Inhalt, Umfang, Darstellung und Format. Zu kleine Rastergrößen sind gesperrt.

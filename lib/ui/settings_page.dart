@@ -191,6 +191,8 @@ class _SettingsPageState extends State<SettingsPage> {
     return ListenableBuilder(
       listenable: appStore,
       builder: (context, _) => ListView(padding: pagePadding(context), children: [
+        Text('HeimTicker $appVersion · Build $appBuild', style: theme.textTheme.titleLarge),
+        const SizedBox(height: 16),
         Text('Portfolioentwicklung', style: theme.textTheme.titleMedium),
         const SizedBox(height: 8),
         DropdownButtonFormField<int>(

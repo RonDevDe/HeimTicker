@@ -6,6 +6,7 @@ import '../core/reports.dart';
 import '../core/snapshot.dart';
 import '../core/store.dart';
 import 'common.dart';
+import 'benchmark_investment.dart';
 import 'widget_editor.dart';
 import 'chart_period.dart';
 import 'forms.dart';
@@ -128,6 +129,7 @@ class _HistoryPageState extends State<HistoryPage> {
               _kpi(context, 'Erträge', fmtEur(w.income)),
               _kpi(context, 'Käufe gesamt / Verkäufe gesamt', '${fmtEur(cur.bought)} / ${fmtEur(cur.sold)}'),
             ]),
+            BenchmarkInvestment(w),
             const SizedBox(height: 12),
             Wrap(spacing: 8, runSpacing: 4, crossAxisAlignment: WrapCrossAlignment.center, children: [
               Text('Linien:', style: theme.textTheme.bodySmall),

@@ -334,7 +334,17 @@ Map<String, dynamic> buildTile(AppStore s, TileConfig t) {
       base['headline'] = fmtEur(w.sale);
       base['sub'] = 'Gewinn ${fmtEur(w.saleGain)} (${fmtPct(w.saleGainPct)}) · ${widgetRangeLabels[t.range]}';
       base['up'] = w.saleGain >= 0;
-      base['rows'] = portfolioRows(w, t.details);
+      final rows = portfolioRows(w, t.details);
+      if (t.type == 'PORTFOLIO' && symbol.isNotEmpty && w.invested > 0) {
+        final index = rows.indexWhere((row) => row['label'] == 'Investiert');
+        if (index >= 0) {
+          final ref = s.benchmarkInvestment(w, t);
+          rows.insert(index + 1, _row(symbol, ref == null ? 'Kurse fehlen' : fmtEur(ref.value),
+              change: ref == null ? '' : fmtPct(ref.value / w.invested - 1),
+              up: ref == null ? null : ref.value >= w.invested));
+        }
+      }
+      base['rows'] = rows;
       final pts = s.portfolioSeries(t.range, replacement: false, include: t.scope.isEmpty ? null : inc);
       base['spark'] = sample(pts.map((h) => h.value).toList(), 60);
       if (t.type == 'PORTFOLIO_CHART') base['chart'] = portfolioChart(pts);

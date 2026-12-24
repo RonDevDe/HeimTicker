@@ -2,7 +2,7 @@
 <h1 align="center">HeimTicker</h1>
 <p align="center"><strong>Aktien, ETFs und Edelmetalle im eigenen Depot verfolgen.</strong><br>Für Windows 11, Linux und Android · Open Source · Kein HeimTicker-Konto</p>
 
-<p align="center"><a href="https://github.com/RonDevDe/HeimTicker/releases/tag/v0.14.1"><strong>Beta 0.14.1 herunterladen</strong></a> · <a href="#einstieg">Erste Schritte</a> · <a href="https://github.com/RonDevDe/HeimTicker/issues/new">Feedback geben</a></p>
+<p align="center"><a href="https://github.com/RonDevDe/HeimTicker/releases/tag/v0.14.4"><strong>Beta 0.14.4 herunterladen</strong></a> · <a href="#einstieg">Erste Schritte</a> · <a href="https://github.com/RonDevDe/HeimTicker/issues/new">Feedback geben</a></p>
 
 ![Testdepot im Design Abendglut: Depotwert, Einstand und Verlauf im Vergleich zu einem ETF](docs/bilder/dashboard.png)
 
@@ -10,28 +10,27 @@ Wie hat sich dein Depot seit dem ersten Kauf entwickelt? Wähle einen ETF als Ve
 
 **In Entwicklung seit November 2026.** Der erste erhaltene Quellstand stammt vom 15. November. Am 22. Dezember 2026 erschien die [erste öffentliche Beta](https://github.com/RonDevDe/HeimTicker/releases/tag/v0.14.1).
 
-## Downloads · Beta 0.14.1
+## Downloads · Beta 0.14.4
 
 Wähle die Datei für dein Gerät. Für die Installation brauchst du weder Git noch Flutter.
 
 | System | Direktdownload | Installation |
 | :--- | :--- | :--- |
-| Windows 11 · x64 | [**Setup.exe**](https://github.com/RonDevDe/HeimTicker/releases/download/v0.14.1/heimticker-0.14.1-setup.exe) | Doppelklick. Ohne Authenticode-Signatur kann Windows warnen. |
-| Android · ARM64 | [**APK**](https://github.com/RonDevDe/HeimTicker/releases/download/v0.14.1/heimticker-0.14.1-arm64.apk) | Auf Smartphone oder Tablet öffnen. Update-Hinweis unten beachten. |
-| Ubuntu / Linux Mint · x64 | [**DEB**](https://github.com/RonDevDe/HeimTicker/releases/download/v0.14.1/heimticker_0.14.1_amd64.deb) | Mit der Paketverwaltung öffnen. |
-| Fedora · x64 | [**RPM**](https://github.com/RonDevDe/HeimTicker/releases/download/v0.14.1/heimticker-0.14.1-1.x86_64.rpm) | Mit der Paketverwaltung öffnen. |
-| Linux · x64 | [**AppImage**](https://github.com/RonDevDe/HeimTicker/releases/download/v0.14.1/HeimTicker-0.14.1-x86_64.AppImage) | Als ausführbar markieren und starten. |
-| KDE Plasma 6 | [**Plasmoid**](https://github.com/RonDevDe/HeimTicker/releases/download/v0.14.1/heimticker-widget-0.14.1.plasmoid) | Optionales Widget, kein Ersatz für die App. |
+| Windows 11 · x64 | [**Setup.exe**](https://github.com/RonDevDe/HeimTicker/releases/download/v0.14.4/heimticker-0.14.4-setup.exe) | Doppelklick. Ohne Authenticode-Signatur kann Windows warnen. |
+| Android · ARM64 + x86_64 | [**APK**](https://github.com/RonDevDe/HeimTicker/releases/download/v0.14.4/heimticker-0.14.4-arm64-x86_64.apk) | Auf Smartphone oder Tablet öffnen. Update-Hinweis unten beachten. |
+| Ubuntu / Linux Mint · x64 | [**DEB**](https://github.com/RonDevDe/HeimTicker/releases/download/v0.14.4/heimticker_0.14.4_amd64.deb) | Mit der Paketverwaltung öffnen. |
+| Fedora · x64 | [**RPM**](https://github.com/RonDevDe/HeimTicker/releases/download/v0.14.4/heimticker-0.14.4-1.x86_64.rpm) | Mit der Paketverwaltung öffnen. |
+| Linux · x64 | [**AppImage**](https://github.com/RonDevDe/HeimTicker/releases/download/v0.14.4/HeimTicker-0.14.4-x86_64.AppImage) | Als ausführbar markieren und starten. |
+| KDE Plasma 6 | [**Plasmoid**](https://github.com/RonDevDe/HeimTicker/releases/download/v0.14.4/heimticker-widget-0.14.4.plasmoid) | Optionales Widget, kein Ersatz für die App. |
 
-[SHA-256-Prüfsummen](https://github.com/RonDevDe/HeimTicker/releases/download/v0.14.1/SHA256SUMS.txt) · [Quellcode der Beta](https://github.com/RonDevDe/HeimTicker/releases/download/v0.14.1/HeimTicker-0.14.1-Quellcode.zip) · [Alle Versionen](https://github.com/RonDevDe/HeimTicker/releases)
+[SHA-256-Prüfsummen](https://github.com/RonDevDe/HeimTicker/releases/download/v0.14.4/SHA256SUMS.txt) · [Quellcode der Beta](https://github.com/RonDevDe/HeimTicker/releases/download/v0.14.4/HeimTicker-0.14.4-Quellcode.zip) · [Alle Versionen](https://github.com/RonDevDe/HeimTicker/releases)
 
-> [!IMPORTANT]
-> **Vor einem Update:** Lege eine Komplettsicherung außerhalb der App ab. Unter Android von 0.14.0 direkt aktualisieren, nicht deinstallieren. Bei älteren Testsignaturen zuerst die [Wechselanleitung](docs/Android-Wechsel-0.14.1.md) lesen und die Wiederherstellung auf einem zweiten Gerät testen. Eine Deinstallation löscht die lokalen App-Daten.
+Vor dem Versionswechsel empfiehlt sich eine Vollsicherung außerhalb der App. Bei älteren Android-Testsignaturen bitte vor einer Deinstallation die [Wechselanleitung](docs/Android-Wechsel-0.14.1.md) beachten.
 
 ## Einstieg
 
 1. **Bestand erfassen.** Trage einen ersten Kauf mit Datum, Stückzahl und Preis ein oder [importiere deine Buchungen per CSV](docs/CSV-Formate.md).
-2. **Entwicklung vergleichen.** Wähle Zeitraum und Vergleichswert, etwa einen ETF auf den MSCI World oder FTSE All-World. Die Kursvergleiche rechnen Ausschüttungen nicht als wiederangelegt ein.
+2. **Entwicklung vergleichen.** Wähle Zeitraum und Vergleichswert, etwa einen ETF auf den MSCI World oder FTSE All-World. Die Kursvergleiche rechnen Ausschüttungen nicht als wiederangelegt ein. Unter „Mein Portfolio“ siehst du, was dieselben Kaufbeträge heute im gewählten Vergleichswert wert wären. Teilverkäufe reduzieren den Vergleich anteilig.
 3. **Übersicht gestalten.** Lege fest, welche Positionen, Listen oder Analysen du sehen möchtest. Android-Widgets kannst du unabhängig vom Dashboard einrichten.
 
 ![Widget-Editor: links die Vorschau, rechts Zeitraum, Analyse und Benchmark](docs/bilder/widget.png)
@@ -48,7 +47,7 @@ HeimTicker speichert dein Depot lokal auf deinem Gerät. Du brauchst keinen eige
 
 ### Die Beta testen
 
-Bei manchen Firmenprofilen kann ein Zertifikatsfehler auftreten. Auf kleinen Kacheln können sich Datumsangaben überlappen. Weitere Hinweise zum Teststand stehen in den [Release-Notizen](https://github.com/RonDevDe/HeimTicker/releases/tag/v0.14.1).
+Bei manchen Firmenprofilen kann ein Zertifikatsfehler auftreten. Auf kleinen Kacheln können sich Datumsangaben überlappen. Weitere Hinweise zum Teststand stehen in den [Release-Notizen](https://github.com/RonDevDe/HeimTicker/releases/tag/v0.14.4).
 
 [**Fehler melden oder Verbesserung vorschlagen**](https://github.com/RonDevDe/HeimTicker/issues/new) · Nenne bitte System, App-Version, Schritte und das erwartete Ergebnis. GitHub-Issues sind öffentlich. Bitte keine echten Depotdaten, Sicherungen oder Zugangsdaten hochladen.
 
@@ -59,6 +58,11 @@ Bei manchen Firmenprofilen kann ein Zertifikatsfehler auftreten. Auf kleinen Kac
 
 Die Daten vor 0.14.1 bezeichnen interne Entwicklungsstände, keine GitHub-Veröffentlichungen. Sie sind anhand der Quellarchive und Projektdokumentation rekonstruiert. Für 0.4.1 ist der Zeitraum anhand der benachbarten Versionen geschätzt.
 
+
+## 0.14.4 – 24.12.2026 – Bestandsvergleich und Versionsanzeige
+
+- Die Einstellungen zeigen Version und Buildnummer an. Android liest beide direkt aus dem installierten Paket.
+- „Mein Portfolio“ vergleicht den heutigen Bestand mit denselben Kaufbeträgen im eingestellten Benchmark. Teilverkäufe zählen anteilig. Fehlen passende Kurse, erscheint ein Hinweis statt eines Schätzwerts.
 
 ## 0.14.1 · 22.12.2026 – Widgets konfigurieren
 

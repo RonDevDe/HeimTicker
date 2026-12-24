@@ -15,6 +15,7 @@ bool get isDesktop => Platform.isLinux || Platform.isWindows || Platform.isMacOS
 Future<void> main(List<String> args) async {
   runZonedGuarded(() async {
     WidgetsFlutterBinding.ensureInitialized();
+    await loadAppVersion();
     startupLog.step('main: Start (${Platform.operatingSystem}, Argumente $args)');
     FlutterError.onError = (details) {
       FlutterError.presentError(details);

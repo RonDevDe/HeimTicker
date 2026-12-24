@@ -56,6 +56,8 @@ class SaleResult {
 }
 
 class Holding {
+  // Null bedeutet eine noch gehaltene Tranche ohne passenden Benchmarkkurs.
+  double? benchmarkUnits = 0;
   double qty = 0, cost = 0, income = 0;
   DateTime? since;
   double get avg => qty.abs() > 1e-12 ? cost / qty : 0;
@@ -63,7 +65,8 @@ class Holding {
 
 /// Läuft alle Buchungen bis [until] durch: Bestand, Einstand (Ø-Kosten) und Verkäufe je Position.
 (Map<String, Holding>, List<SaleResult>) avgCostLedger(
-    Map<String, Instrument> instruments, List<Txn> txsSorted, DateTime until) {
+    Map<String, Instrument> instruments, List<Txn> txsSorted, DateTime until,
+    {double? Function(DateTime)? benchmarkPrice}) {
   final h = <String, Holding>{};
   final sales = <SaleResult>[];
   for (final x in txsSorted) {
@@ -75,17 +78,26 @@ class Holding {
       case 'KAUF':
         if (p.qty.abs() < 1e-12) p.since = x.date;
         p.qty += x.quantity;
-        p.cost += x.quantity * x.price + x.fees;
+        final amount = x.quantity * x.price + x.fees;
+        p.cost += amount;
+        if (benchmarkPrice != null && amount != 0) {
+          final price = benchmarkPrice(x.date);
+          p.benchmarkUnits = price == null || p.benchmarkUnits == null ? null : p.benchmarkUnits! + amount / price;
+        }
       case 'VERKAUF':
         final avg = p.avg;
         final q = math.min(x.quantity, p.qty > 0 ? p.qty : x.quantity);
         final cost = avg * q;
         sales.add(SaleResult(x.date, inst, x.quantity, cost, x.quantity * x.price - x.fees, p.since ?? x.date, x.source, x.note));
+        if (benchmarkPrice != null && p.qty > 0 && p.benchmarkUnits != null) {
+          p.benchmarkUnits = p.benchmarkUnits! * (1 - q / p.qty);
+        }
         p.qty -= x.quantity;
         p.cost -= cost;
         if (p.qty.abs() < 1e-9) {
           p.qty = 0;
           p.cost = 0;
+          p.benchmarkUnits = 0;
         }
       case 'DIVIDENDE':
         p.income += x.quantity * x.price - x.fees;

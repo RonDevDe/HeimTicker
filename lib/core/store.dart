@@ -5,6 +5,7 @@ import 'dart:io';
 import 'dart:math';
 
 import 'package:flutter/foundation.dart';
+import 'package:flutter/services.dart';
 import 'package:path_provider/path_provider.dart';
 
 import 'analysis.dart';
@@ -17,14 +18,40 @@ import 'market_data.dart';
 import 'models.dart';
 import 'news.dart';
 import 'providers.dart';
-import 'reports.dart' show PortfolioWorth, TradeMark, portfolioWorth, tradeMarks;
+import 'reports.dart' show PortfolioWorth, TradeMark, portfolioWorth, tradeMarks, avgCostLedger;
 import 'security.dart';
 import 'simulation.dart';
 import 'snapshot.dart';
 import 'wiki_content.dart';
 import 'startup_log.dart';
 
-const appVersion = '0.14.1';
+String appVersion = 'unbekannt';
+String appBuild = '–';
+
+Future<void> loadAppVersion() async {
+  if (Platform.isAndroid) {
+    try {
+      final info = await const MethodChannel('de.tvlight.tvlight/version')
+          .invokeMapMethod<String, String>('installed');
+      if (info?['name'] != null && info?['build'] != null) {
+        appVersion = info!['name']!;
+        appBuild = info['build']!;
+        return;
+      }
+    } on PlatformException {
+      return;
+    } on MissingPluginException {
+      return;
+    }
+    return;
+  }
+  final manifest = await rootBundle.loadString('pubspec.yaml');
+  final match = RegExp(r'^version:\s*([^+\s]+)\+(\d+)', multiLine: true).firstMatch(manifest);
+  if (match != null) {
+    appVersion = match[1]!;
+    appBuild = match[2]!;
+  }
+}
 const dataFileName = 'hometicker-data.json';
 const backupFormat = 'hometicker-sicherung-2';
 // Sicherungen aus der Zeit vor der Umbenennung (tvlight) werden weiter gelesen.
@@ -80,6 +107,33 @@ class AppStore extends ChangeNotifier {
 
   // Bestehende Analyse- und Vergleichsansichten verwenden die globale Auswahl.
   String get benchmarkSymbol => benchmarkSymbolFor();
+
+  /// Hypothetischer Kurswert der noch gehaltenen Kaufbeträge, nicht zeitgewichtete Rendite.
+  ({double value, DateTime date})? benchmarkInvestment(PortfolioWorth w, [TileConfig? tile]) {
+    final prices = benchmarkFor(tile);
+    if (w.invested <= 0 || prices.isEmpty) return null;
+    final daily = {for (final p in prices) if (p.value.isFinite && p.value > 0) day(p.date): p.value};
+    // Nur bereits bekannte Kurse verwenden. Maximal eine Woche überbrücken.
+    DateTime? quoteDay(DateTime date) {
+      for (var n = 0; n <= 7; n++) {
+        final d = day(date).subtract(Duration(days: n));
+        if (daily.containsKey(d)) return d;
+      }
+      return null;
+    }
+    final end = quoteDay(w.date);
+    if (end == null) return null;
+    final (hold, _) = avgCostLedger({for (final p in w.held) p.inst.id: p.inst}, sortedTxns, w.date,
+        benchmarkPrice: (date) => daily[quoteDay(date)]);
+    var units = 0.0;
+    for (final p in w.held) {
+      final count = hold[p.inst.id]?.benchmarkUnits;
+      if (count == null) return null;
+      units += count;
+    }
+    final value = units * daily[end]!;
+    return value.isFinite ? (value: value, date: end) : null;
+  }
   set benchmarkSymbol(String value) => settings.benchmark = value;
   List<PricePoint> get benchmark => benchmarkFor();
   set benchmark(List<PricePoint> value) => _benchmarks[benchmarkSymbol] = value;

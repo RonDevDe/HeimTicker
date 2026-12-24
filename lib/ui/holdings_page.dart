@@ -7,6 +7,7 @@ import '../core/reports.dart';
 import '../core/snapshot.dart';
 import '../core/store.dart';
 import 'common.dart';
+import 'benchmark_investment.dart';
 import 'dealer_prices.dart';
 import 'forms.dart';
 import 'history_page.dart';
@@ -132,6 +133,7 @@ class _HoldingsPageState extends State<HoldingsPage> {
                   style: TextStyle(color: changeColor(context, w.saleGain >= 0))),
               trailing: Text(fmtEur(w.sale), style: Theme.of(context).textTheme.titleMedium),
             ),
+            BenchmarkInvestment(w),
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 12),
               child: Wrap(spacing: 6, runSpacing: 4, crossAxisAlignment: WrapCrossAlignment.center, children: [
